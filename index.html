@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>インクルーシブ教育実践 合同職員研修 演習ナビ</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="app-header">
+    <div class="container header-inner">
+      <div class="header-title-group">
+        <span class="badge-pill">特別支援学校 × 小学校 合同職員研修</span>
+        <h1>インクルーシブ教育実践 演習ナビ</h1>
+        <p class="header-subtitle">
+          Gemini（Gem）で授業案をつくり、自動で要約してPadletに共有する5ステップ・ワークスペース
+        </p>
+      </div>
+
+      <div class="progress-panel" aria-label="研修の進捗状況">
+        <div class="progress-header">
+          <span class="progress-label">演習の進捗</span>
+          <span id="progressCount" class="progress-count">0 / 5 完了</span>
+        </div>
+        <div class="progress-bar-track" role="progressbar" aria-valuemin="0" aria-valuemax="5" aria-valuenow="0" id="progressBarTrack">
+          <div id="progressBarFill" class="progress-bar-fill"></div>
+        </div>
+        <nav class="step-nav" aria-label="ステップ移動">
+          <a href="#step-1" class="step-chip" data-step="1"><span class="step-chip-num">1</span>Gem</a>
+          <a href="#step-2" class="step-chip" data-step="2"><span class="step-chip-num">2</span>実態確認</a>
+          <a href="#step-3" class="step-chip" data-step="3"><span class="step-chip-num">3</span>案を貼付</a>
+          <a href="#step-4" class="step-chip" data-step="4"><span class="step-chip-num">4</span>要約コピー</a>
+          <a href="#step-5" class="step-chip" data-step="5"><span class="step-chip-num">5</span>Padlet共有</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <div id="completionBanner" class="completion-banner hidden" role="status" aria-live="polite">
+      <div class="completion-icon" aria-hidden="true">✓</div>
+      <div>
+        <strong>すべての演習ステップが完了しました！</strong>
+        <p>Padletで他の先生方の活動案も閲覧し、視点や手立ての工夫を共有しましょう。</p>
+      </div>
+    </div>
+
+    <!-- STEP 1 & STEP 2 -->
+    <section class="step-grid-top" aria-label="準備と授業案作成">
+      <!-- STEP 1 -->
+      <article id="step-1" class="card step-card" data-step-card="1">
+        <div class="step-card-header">
+          <div class="step-badge">STEP 1</div>
+          <label class="done-toggle">
+            <input type="checkbox" class="step-checkbox" data-step="1" />
+            <span>完了</span>
+          </label>
+        </div>
+        <h2>Geminiの専用Gemを開く</h2>
+        <p class="step-desc">
+          ご自身の端末でインクルーシブ授業案作成用のGemを開きます。開いたタブはそのまま残し、この画面に戻ってSTEP 2へ進んでください。
+        </p>
+        <div class="card-actions">
+          <a
+            id="openGemLink"
+            class="btn btn-primary btn-lg external-step-link"
+            data-auto-step="1"
+            href="https://gemini.google.com/gem/1FkvHUqS38DAMt9tpYB0trwPCX1w0AzGO?usp=sharing"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Gemini（Gem）を開く <span aria-hidden="true">↗</span>
+          </a>
+          <button
+            type="button"
+            class="btn btn-ghost btn-sm copy-url-btn"
+            data-url="https://gemini.google.com/gem/1FkvHUqS38DAMt9tpYB0trwPCX1w0AzGO?usp=sharing"
+            data-label="GemのURL"
+          >
+            URLをコピー
+          </button>
+        </div>
+        <p class="helper-note">
+          ※ Googleアカウントへのログインを求められた場合は、校務・研修用アカウントでログインしてください。
+        </p>
+      </article>
+
+      <!-- STEP 2 -->
+      <article id="step-2" class="card step-card" data-step-card="2">
+        <div class="step-card-header">
+          <div class="step-badge">STEP 2</div>
+          <label class="done-toggle">
+            <input type="checkbox" class="step-checkbox" data-step="2" />
+            <span>完了</span>
+          </label>
+        </div>
+        <h2>児童の実態・演習課題をコピーしてGemに入力</h2>
+        <p class="step-desc">
+          演習用のGoogleサイトを開いて「児童の実態」と「演習課題」をコピーし、STEP 1のGemに貼り付けて対話しながら授業案を完成させます。
+        </p>
+        <div class="card-actions">
+          <a
+            id="openSiteLink"
+            class="btn btn-secondary btn-lg external-step-link"
+            data-auto-step="2"
+            href="https://sites.google.com/view/inclusive-jyoyo-isetoku/full-page-embed"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Googleサイト（実態・課題）を開く <span aria-hidden="true">↗</span>
+          </a>
+          <button
+            type="button"
+            class="btn btn-ghost btn-sm copy-url-btn"
+            data-url="https://sites.google.com/view/inclusive-jyoyo-isetoku/full-page-embed"
+            data-label="GoogleサイトのURL"
+          >
+            URLをコピー
+          </button>
+        </div>
+        <p class="helper-note">
+          💡 コツ：Gemが出した案に「この配慮も足したい」「時間を短く」など追加で話しかけると、より実践的な案になります。
+        </p>
+      </article>
+    </section>
+
+    <!-- STEP 3 & STEP 4 WORKSPACE -->
+    <section class="workspace-card card" aria-label="授業案の貼り付けと自動要約">
+      <div class="workspace-banner">
+        <div>
+          <span class="workspace-tag">授業案の整理・要約ワークスペース</span>
+          <h2 class="workspace-title">Geminiの授業案を貼るだけで「活動名・活動内容・教材・配慮事項」を自動抽出</h2>
+        </div>
+        <span class="privacy-pill" title="入力内容はブラウザ内にのみ保存されます">
+          🔒 端末内処理（外部送信なし）
+        </span>
+      </div>
+
+      <div class="workspace-columns">
+        <!-- STEP 3 -->
+        <div id="step-3" class="workspace-pane" data-step-card="3">
+          <div class="step-card-header">
+            <div class="step-badge">STEP 3</div>
+            <label class="done-toggle">
+              <input type="checkbox" class="step-checkbox" data-step="3" />
+              <span>完了</span>
+            </label>
+          </div>
+          <h3>完成した授業案を貼り付ける</h3>
+          <p class="step-desc-sm">
+            Gemが作成した授業案をまるごとコピーし、下の枠に貼り付けてください。貼り付けた瞬間に右側で自動要約されます。
+          </p>
+
+          <div class="toolbar-row">
+            <button type="button" id="pastePlanBtn" class="btn btn-outline btn-sm">
+              📋 クリップボードから貼り付け
+            </button>
+            <button type="button" id="loadSampleBtn" class="btn btn-ghost btn-sm">
+              サンプルで試す
+            </button>
+            <button type="button" id="clearPlanBtn" class="btn btn-ghost btn-sm text-muted">
+              消去
+            </button>
+          </div>
+
+          <label for="rawPlanInput" class="sr-only">Gemで作成した授業案の入力欄</label>
+          <textarea
+            id="rawPlanInput"
+            class="plan-textarea"
+            rows="13"
+            placeholder="ここにGemini（Gem）で作成した授業案をそのまま貼り付けてください。&#10;&#10;（例：単元名、ねらい、授業の流れ、合理的配慮や支援の手立てなど、長い文章やMarkdown形式のままでOKです）"
+          ></textarea>
+
+          <div class="textarea-footer">
+            <span id="rawCharCount" class="char-counter">0 文字</span>
+            <span class="hint-inline">貼り付けると自動でSTEP 4に要約されます</span>
+          </div>
+        </div>
+
+        <!-- Arrow Divider -->
+        <div class="workspace-arrow" aria-hidden="true">
+          <span class="arrow-circle">→</span>
+        </div>
+
+        <!-- STEP 4 -->
+        <div id="step-4" class="workspace-pane" data-step-card="4">
+          <div class="step-card-header">
+            <div class="step-badge step-badge-accent">STEP 4</div>
+            <label class="done-toggle">
+              <input type="checkbox" class="step-checkbox" data-step="4" />
+              <span>完了</span>
+            </label>
+          </div>
+          <h3>Padlet用に自動整理・コピーする</h3>
+          <p class="step-desc-sm">
+            貼り付けた授業案から <strong>活動名・活動内容・教材・配慮事項</strong> を自動でピックアップします。必要に応じて微調整し、コピーしてください。
+          </p>
+
+          <div class="meta-inputs">
+            <div class="meta-field">
+              <label for="authorSchoolInput">所属・校種（任意）</label>
+              <input
+                type="text"
+                id="authorSchoolInput"
+                placeholder="例：〇〇小学校 / 〇〇特支"
+                maxlength="40"
+              />
+            </div>
+            <div class="meta-field">
+              <label for="authorNameInput">グループ・氏名（任意）</label>
+              <input
+                type="text"
+                id="authorNameInput"
+                placeholder="例：Aグループ / 山田"
+                maxlength="40"
+              />
+            </div>
+          </div>
+
+          <div class="mode-selector" role="group" aria-label="抽出・要約の形式">
+            <span class="mode-label">抽出形式：</span>
+            <button type="button" class="mode-btn active" data-mode="standard">
+              Padlet標準（4項目）
+            </button>
+            <button type="button" class="mode-btn" data-mode="compact">
+              超コンパクト
+            </button>
+            <button type="button" class="mode-btn" data-mode="detailed">
+              詳細ピックアップ
+            </button>
+            <button type="button" id="resummarizeBtn" class="btn btn-ghost btn-xs" title="貼り付け内容から再抽出する">
+              ↻ 再抽出
+            </button>
+          </div>
+
+          <label for="summaryOutput" class="sr-only">Padlet投稿用の要約テキスト</label>
+          <textarea
+            id="summaryOutput"
+            class="plan-textarea summary-textarea"
+            rows="10"
+            placeholder="左のSTEP 3に授業案を貼り付けると、ここにPadlet投稿用の要約が自動で表示されます。直接編集することもできます。"
+          ></textarea>
+
+          <div class="textarea-footer">
+            <span id="summaryCharCount" class="char-counter">0 文字</span>
+            <span id="summaryStatusNote" class="hint-inline">手動で微調整もできます</span>
+          </div>
+
+          <div class="copy-cta-row">
+            <button type="button" id="copySummaryBtn" class="btn btn-primary btn-lg btn-block">
+              📋 要約をコピーしてSTEP 5へ進む
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STEP 5 -->
+    <article id="step-5" class="card step-card step-card-final" data-step-card="5">
+      <div class="step-card-header">
+        <div class="step-badge">STEP 5</div>
+        <label class="done-toggle">
+          <input type="checkbox" class="step-checkbox" data-step="5" />
+          <span>完了</span>
+        </label>
+      </div>
+      <div class="step5-layout">
+        <div class="step5-main">
+          <h2>Padletに貼り付けて全員で共有・閲覧する</h2>
+          <p class="step-desc">
+            STEP 4でコピーした要約をPadletに投稿しましょう。投稿後は他の先生方の活動案も読み、「いいね」やコメントで学び合いましょう。
+          </p>
+          <div class="card-actions">
+            <a
+              id="openPadletLink"
+              class="btn btn-primary btn-lg external-step-link"
+              data-auto-step="5"
+              href="https://padlet.com/hashiuraaki/1207-s025zcpxeov7ablz0v0u"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Padletを開いて貼り付ける <span aria-hidden="true">↗</span>
+            </a>
+            <button
+              type="button"
+              class="btn btn-ghost btn-sm copy-url-btn"
+              data-url="https://padlet.com/hashiuraaki/1207-s025zcpxeov7ablz0v0u"
+              data-label="PadletのURL"
+            >
+              URLをコピー
+            </button>
+          </div>
+        </div>
+
+        <ol class="padlet-guide">
+          <li>Padlet画面の <strong>「＋」ボタン</strong> を押す</li>
+          <li>件名に「題材名・グループ名」などを入力する</li>
+          <li>本文欄に貼り付け（<code>Ctrl+V</code> / 長押しペースト）して <strong>「公開」</strong></li>
+        </ol>
+      </div>
+    </article>
+  </main>
+
+  <footer class="app-footer">
+    <div class="container footer-inner">
+      <p class="footer-note">
+        入力された授業案や進捗状況はお使いのブラウザ内にのみ一時保存され、外部サーバーには送信されません。
+      </p>
+      <button type="button" id="resetAllBtn" class="btn btn-ghost btn-xs text-muted">
+        入力と進捗をリセット
+      </button>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="summarizer.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
